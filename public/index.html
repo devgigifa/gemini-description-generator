@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemini Description Generator</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" fill="url(#gemGrad)" />
+          <defs>
+            <linearGradient id="gemGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#4285F4" />
+              <stop offset="0.5" stop-color="#9B72CB" />
+              <stop offset="1" stop-color="#D96570" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <h1>Gemini Description Generator</h1>
+      </div>
+    </header>
+
+    <section class="upload-card">
+      <h2>Enviar nova imagem</h2>
+      <form class="upload-form" id="uploadForm">
+        <label class="file-picker" for="imagemInput">
+          <span class="file-picker-btn">Escolher imagem</span>
+          <span class="file-picker-name" id="fileName">Nenhum arquivo selecionado</span>
+        </label>
+        <input type="file" id="imagemInput" accept="image/*" required hidden />
+        <button type="submit" id="submitBtn">Enviar imagem</button>
+      </form>
+      <div class="status" id="statusMsg"></div>
+      <p class="ai-disclaimer">Aviso: as descrições são geradas por IA e podem conter imprecisões.</p>
+    </section>
+
+    <main id="postsGrid" class="grid"></main>
+  </div>
+
+  <div id="postModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-body">
+        <p id="modalDesc" class="card-desc"></p>
+        <span id="modalId" class="card-id"></span>
+        <div class="modal-actions">
+          <button type="button" id="modalBackBtn" class="btn-secondary">Voltar</button>
+          <button type="button" id="modalDeleteBtn" class="btn-danger">Excluir</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

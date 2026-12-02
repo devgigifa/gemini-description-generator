@@ -1,8 +1,8 @@
 {
-  "name": "",
+  "name": "gemini-description-generator",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Node.js + Express API and web interface for image description generation with Google Gemini",
+  "main": "server.js",
   "type": "module",
   "license": "AGPL-version-3.0",
   "private": false,
@@ -24,10 +24,17 @@
   },
   "contributors": [],
   "scripts": {
-    "dev": "",
+    "dev": "node --watch server.js",
+    "start": "node server.js",
     "test": ""
   },
   "dependencies": {
-    "express": "^4.21.1"
+    "@google/genai": "^3.6.1",
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "mongodb": "^7.9.1",
+    "multer": "^2.5.0"
   }
 }

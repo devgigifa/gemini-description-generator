@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "29e086cdcbdd36a76e25df5b",
+    "descricao": "Uma imagem espetacular da Nebulosa do Véu, localizada na constelação de Cygnus a cerca de 2.400 anos-luz de distância, capturada pelo Telescópio Espacial Hubble em luz visível. O registro detalha os filamentos coloridos e intrincados de gás e poeira ionizados resultantes da explosão de uma supernova.",
+    "imgUrl": "http://localhost:3000/Cyg_NGC6960.png",
+    "alt": "Imagem enviada pelo usuário"
+  },
+  {
+    "_id": "1d1722d9f02fcb7a5ff84422",
+    "descricao": "Um esquilo fofo está de pé nas patas traseiras em um gramado verde e segura delicadamente a cabeça de uma margarida amarela com as patinhas dianteiras. A imagem captura o animal em perfil, com o foco nítido em seu pelo texturizado e no contraste vibrante da flor.",
+    "imgUrl": "http://localhost:3000/1d1722d9f02fcb7a5ff84422.png",
+    "alt": "Imagem enviada pelo usuário"
+  },
+  {
+    "_id": "622cde625102100ce56214ef",
+    "descricao": "A imagem mostra a Nebulosa de Hélice (Helix Nebula), localizada na constelação de Aquarius (Aquarius), catalogada como NGC 7293, a uma distância aproximada de 655 anos-luz. A captura foi realizada pelo telescópio espacial Hubble utilizando luz visível com instrumentos da Wide Field Camera 3 e Advanced Camera for Surveys.",
+    "imgUrl": "http://localhost:3000/Aqr_NGC7293.png",
+    "alt": "Imagem enviada pelo usuário"
+  },
+  {
+    "_id": "df28c1152aea23466c23205e",
+    "descricao": "A imagem mostra a Nebulosa Bolha (NGC 7635), localizada na constelação Cassiopeia a cerca de 8000 anos-luz de distância, capturada em luz visível pelo telescópio espacial Hubble utilizando a câmera WFC3.",
+    "imgUrl": "http://localhost:3000/Cas_NGC7635.png",
+    "alt": "Imagem enviada pelo usuário"
+  },
+  {
+    "_id": "6bf333c8fa661ffe4619375b",
+    "descricao": "Esta impressionante imagem do Telescópio Espacial James Webb, capturada na banda do infravermelho pela câmera NIRCam, mostra a borda da cavidade gasosa na nebulosa Carina, localizada na constelação Carina a uma distância aproximada de 7.600 anos-luz.",
+    "imgUrl": "http://localhost:3000/Car_NGC3324.png",
+    "alt": "Imagem enviada pelo usuário"
+  },
+  {
+    "_id": "91d450a06709503f0df354b0",
+    "descricao": "Uma fotografia histórica colorida retratando um grupo de renomados cientistas e físicos, incluindo Albert Einstein e Marie Curie, reunidos ao ar livre.",
+    "imgUrl": "http://localhost:3000/91d450a06709503f0df354b0.png",
+    "alt": "Imagem enviada pelo usuário"
+  }
+]
